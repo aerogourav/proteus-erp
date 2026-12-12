@@ -3,6 +3,8 @@ export const deSiteTranslations: [string, string][] = [
   // Navigation, header, footer
   ["How it works", "So funktioniert es"],
   ["Demo", "Demo"],
+  ["Case study", "Fallstudie"],
+  ["Read the case study", "Zur Fallstudie"],
   ["Privacy", "Datenschutz"],
   ["Impressum", "Impressum"],
   ["Book a workflow call", "Workflow-Gespräch vereinbaren"],

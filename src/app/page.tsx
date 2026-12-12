@@ -130,6 +130,20 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="b-section" style={{ paddingTop: 0 }} id="case-study" aria-labelledby="case-teaser-title">
+        <div className="b-wrap">
+          <Link className="b-case-teaser" href="/work/agro-calling-crm" style={{ color: "inherit", textDecoration: "none" }}>
+            <div>
+              <span className="b-kicker">Case study · India</span>
+              <h2 className="b-h2" id="case-teaser-title">A calling CRM for an agro-chemical company.</h2>
+              <p className="b-lead">The same configurable core, set up for Water Agro Life: daily call lists, follow-ups, orders, payments and reports, in English and Hinglish.</p>
+              <span className="b-hero-pilot" style={{ display: "block" }}><span style={{ display: "inline-flex", alignItems: "center", gap: 6, color: "var(--b-accent-ink)" }}>Read the case study <ArrowRight size={16} /></span></span>
+            </div>
+            <figure className="b-shot"><Image src="/case-studies/agro-crm/overview.webp" width={1360} height={900} sizes="(max-width: 860px) 100vw, 520px" alt="Caller dashboard of the Water Agro Life CRM with today’s call list" /><figcaption>Sample data</figcaption></figure>
+          </Link>
+        </div>
+      </section>
+
       <section className="b-section b-offers-section" id="offers" aria-labelledby="offers-title">
         <div className="b-wrap">
           <span className="b-kicker">Get started</span>
