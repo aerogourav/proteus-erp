@@ -4,6 +4,8 @@ export const deSiteTranslations: [string, string][] = [
   ["How it works", "So funktioniert es"],
   ["Demo", "Demo"],
   ["Case study", "Fallstudie"],
+  ["Agro CRM (India)", "Agro-CRM (Indien)"],
+  ["Try the live demo", "Live-Demo ausprobieren"],
   ["Read the case study", "Zur Fallstudie"],
   ["Privacy", "Datenschutz"],
   ["Impressum", "Impressum"],
