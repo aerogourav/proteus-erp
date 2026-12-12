@@ -8,7 +8,8 @@ function verifiedHttpsOrigin(value: string | undefined) {
   }
 }
 
-const whatsappRaw = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "").replace(/\D/g, "");
+// Default: BOH ERP sales WhatsApp. NEXT_PUBLIC_WHATSAPP_NUMBER overrides it; set it to "0" to hide the buttons.
+const whatsappRaw = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "918221940330").replace(/\D/g, "");
 
 const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() ?? "";
 const validContactEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactEmail) ? contactEmail : "";
