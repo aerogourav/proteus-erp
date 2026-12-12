@@ -66,10 +66,10 @@ export default function AgroLandingPage() {
         <div className="b-wrap b-film-wrap">
           <span className="b-kicker">1 minute ka video</span>
           <h2 className="b-h2" id="agro-video-title">Dekhiye, caller ka din kaise chalta hai.</h2>
-          <video className="b-film" controls playsInline preload="none" poster="/video/agro-crm-promo-poster.jpg" aria-label="Agro Calling CRM promo video, 1 minute 13 seconds, Hinglish captions">
+          <video className="b-film" controls playsInline preload="none" poster="/video/agro-crm-promo-poster.jpg" aria-label="Agro Calling CRM promo video, 1 minute 25 seconds, Hindi voiceover and Hinglish captions">
             <source src="/video/agro-crm-promo.mp4" type="video/mp4" />
           </video>
-          <p className="b-fineprint">Hinglish captions · demo company aur sample data</p>
+          <p className="b-fineprint">Hindi awaaz + Hinglish captions · demo company aur sample data</p>
         </div>
       </section>
 
