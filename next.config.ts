@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   distDir: process.env.BOH_DIST_DIR ?? process.env.PROTEUS_DIST_DIR ?? ".next",
   cacheComponents: true,
   partialPrefetching: true,
+  async rewrites() {
+    // The agro calling CRM demo is a single static page in /public/agro-demo.
+    return [{ source: "/agro-demo", destination: "/agro-demo/index.html" }];
+  },
   async redirects() {
     return [
       { source: "/product", destination: "/#how-it-works", permanent: false },

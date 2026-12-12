@@ -9,7 +9,7 @@ import { LanguageSwitcher } from "@/components/language-provider";
 const links = [
   { label: "Get started", href: "/#offers" },
   { label: "Demo", href: "/demo/start" },
-  { label: "Case study", href: "/work/agro-calling-crm" },
+  { label: "Agro CRM (India)", href: "/agro" },
   { label: "Tutorials", href: "/tutorials" },
   { label: "Contact", href: "/contact" },
 ];

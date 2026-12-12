@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SiteFooter } from "@/components/marketing/site-footer";
 import { SiteHeader } from "@/components/marketing/site-header";
+import { WhatsAppFloat } from "@/components/marketing/whatsapp-button";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata("Case study: Calling CRM for an agro-chemical company in India", "How BOH ERP built a calling and order CRM for Water Agro Life LLP: daily call lists, one-tap call results, follow-ups, orders with fixed pack prices, finance and reports, in English and Hinglish.", "/work/agro-calling-crm");
@@ -60,7 +61,7 @@ export default function AgroCallingCrmCaseStudy() {
             <p className="b-lead">Water Agro Life sells crop protection and nutrition products to farmers by phone. We replaced their notebooks and spreadsheets with one app for calls, follow-ups, orders and payments, set up around how their team already works.</p>
             <div className="b-hero-actions">
               <Link className="b-btn b-btn-primary" href="/contact?offer=call">Get one for your company <ArrowRight size={18} /></Link>
-              <a className="b-btn b-btn-ghost" href="#screens">See the screens</a>
+              <a className="b-btn b-btn-ghost" href="/agro-demo" target="_blank" rel="noopener">Try the live demo</a>
             </div>
           </div>
           <div className="b-case-phones">
@@ -92,6 +93,17 @@ export default function AgroCallingCrmCaseStudy() {
             <h3>{title}</h3>
             <p>{body}</p>
           </article>)}</div>
+        </div>
+      </section>
+
+      <section className="b-section" style={{ paddingTop: 0 }} id="video" aria-labelledby="case-video-title">
+        <div className="b-wrap b-film-wrap">
+          <span className="b-kicker">1-minute video</span>
+          <h2 className="b-h2" id="case-video-title">A caller’s day in the CRM.</h2>
+          <video className="b-film" controls playsInline preload="none" poster="/video/agro-crm-promo-poster.jpg" aria-label="Agro calling CRM promo video, 1 minute 21 seconds, English voiceover and Hinglish captions">
+            <source src="/video/agro-crm-promo.mp4" type="video/mp4" />
+          </video>
+          <p className="b-fineprint">English voiceover, Hinglish captions · demo company and sample data</p>
         </div>
       </section>
 
@@ -141,6 +153,7 @@ export default function AgroCallingCrmCaseStudy() {
         </div>
       </section>
     </main>
+    <WhatsAppFloat />
     <SiteFooter />
   </div>;
 }

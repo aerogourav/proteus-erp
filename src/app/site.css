@@ -650,6 +650,10 @@
 .b-case-quote.is-pending p { margin: 0; color: var(--b-muted); font-size: 16px; line-height: 1.6; }
 .b-case-teaser { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(20px, 3vw, 36px); background: var(--b-glass); border: 1px solid var(--b-glass-edge); border-radius: 28px; box-shadow: var(--b-shadow); }
 .b-case-teaser .b-h2 { font-size: clamp(28px, 3.4vw, 42px); }
+
+.b-case-feature-cta { display: grid; gap: 10px; align-content: start; justify-items: start; background: transparent; border: 2px dashed #CFC6E8; box-shadow: none; }
+.b-wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 60; display: grid; place-items: center; width: 58px; height: 58px; color: #FFFFFF; background: #1FA855; border-radius: 50%; box-shadow: 0 12px 28px -10px rgba(0, 0, 0, .45); }
+.b-wa-float:hover { background: #178C46; }
 @media (max-width: 1000px) { .b-case-features { grid-template-columns: repeat(2, minmax(0, 1fr)); } .b-case-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 860px) { .b-case-screens, .b-case-teaser { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .b-case-features { grid-template-columns: 1fr; } .b-case-facts { gap: 10px; } .b-case-facts div { padding: 12px 14px; } .b-case-facts dd { font-size: 14px; } }
