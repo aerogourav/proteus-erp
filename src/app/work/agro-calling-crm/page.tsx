@@ -98,12 +98,12 @@ export default function AgroCallingCrmCaseStudy() {
 
       <section className="b-section" style={{ paddingTop: 0 }} id="video" aria-labelledby="case-video-title">
         <div className="b-wrap b-film-wrap">
-          <span className="b-kicker">2-minute demo</span>
+          <span className="b-kicker">1-minute video</span>
           <h2 className="b-h2" id="case-video-title">A caller’s day in the CRM.</h2>
-          <video className="b-film" controls playsInline preload="none" poster="/video/agro-crm-demo-poster.jpg" aria-label="Agro calling CRM demo video, 2 minutes, Hinglish voiceover">
-            <source src="/video/agro-crm-demo.mp4" type="video/mp4" />
+          <video className="b-film" controls playsInline preload="none" poster="/video/agro-crm-promo-poster.jpg" aria-label="Agro calling CRM promo video, 1 minute 13 seconds, Hinglish captions">
+            <source src="/video/agro-crm-promo.mp4" type="video/mp4" />
           </video>
-          <p className="b-fineprint">Hinglish voiceover · sample data</p>
+          <p className="b-fineprint">Hinglish captions · demo company and sample data</p>
         </div>
       </section>
 

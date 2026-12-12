@@ -45,7 +45,7 @@ export default function AgroLandingPage() {
               <a className="b-btn b-btn-primary" href="/agro-demo" target="_blank" rel="noopener">Live demo kholein <ArrowRight size={18} /></a>
               <WhatsAppButton className="b-btn b-btn-ghost" />
             </div>
-            <p className="b-hero-pilot"><a href="#video"><PlayCircle size={16} aria-hidden="true" /> 2 minute ka video dekhein</a></p>
+            <p className="b-hero-pilot"><a href="#video"><PlayCircle size={16} aria-hidden="true" /> 1 minute ka video dekhein</a></p>
           </div>
           <div className="b-case-phones">
             <figure className="b-shot b-case-phone"><Image src="/case-studies/agro-crm/overview-mobile.webp" width={360} height={780} priority sizes="(max-width: 900px) 45vw, 260px" alt="Caller dashboard on a phone: farmers to call today" /></figure>
@@ -64,12 +64,12 @@ export default function AgroLandingPage() {
 
       <section className="b-section" style={{ paddingTop: 0 }} id="video" aria-labelledby="agro-video-title">
         <div className="b-wrap b-film-wrap">
-          <span className="b-kicker">2 minute ka demo</span>
+          <span className="b-kicker">1 minute ka video</span>
           <h2 className="b-h2" id="agro-video-title">Dekhiye, caller ka din kaise chalta hai.</h2>
-          <video className="b-film" controls playsInline preload="none" poster="/video/agro-crm-demo-poster.jpg" aria-label="Agro Calling CRM demo video, 2 minutes, Hinglish voiceover">
-            <source src="/video/agro-crm-demo.mp4" type="video/mp4" />
+          <video className="b-film" controls playsInline preload="none" poster="/video/agro-crm-promo-poster.jpg" aria-label="Agro Calling CRM promo video, 1 minute 13 seconds, Hinglish captions">
+            <source src="/video/agro-crm-promo.mp4" type="video/mp4" />
           </video>
-          <p className="b-fineprint">Hinglish voiceover · Water Agro Life ke CRM se, sample data ke saath</p>
+          <p className="b-fineprint">Hinglish captions · demo company aur sample data</p>
         </div>
       </section>
 
